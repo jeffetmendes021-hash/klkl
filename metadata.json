@@ -1,0 +1,6 @@
+{
+  "name": "YouVideo",
+  "description": "Plataforma de vídeos com upload, reprodução, canais e feed de inscritos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
